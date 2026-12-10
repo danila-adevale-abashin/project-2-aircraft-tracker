@@ -24,9 +24,7 @@ class AeroplanesAPI(BaseAPI):
         headers = {"User-Agent": "coursework-app/1.0"}
         params = {"country": country, "format": "json", "limit": 1}
 
-        response = requests.get(
-            self.__openstreetmap_url, params=params, headers=headers, timeout=10
-        )
+        response = requests.get(self.__openstreetmap_url, params=params, headers=headers, timeout=10)
         response.raise_for_status()
         data = response.json()
 

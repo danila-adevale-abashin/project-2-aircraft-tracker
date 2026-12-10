@@ -16,10 +16,7 @@ def get_aeroplanes_by_altitude(aeroplanes: list[Aeroplane], alt_range: str) -> l
         low, high = map(float, alt_range.split("-"))
     except (ValueError, AttributeError):
         return aeroplanes
-    return [
-        a for a in aeroplanes
-        if a.baro_altitude is not None and low <= a.baro_altitude <= high
-    ]
+    return [a for a in aeroplanes if a.baro_altitude is not None and low <= a.baro_altitude <= high]
 
 
 def sort_aeroplanes(aeroplanes: list[Aeroplane]) -> list[Aeroplane]:

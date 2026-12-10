@@ -81,3 +81,7 @@ warn_return_any = true
 exclude = 'venv'
 #mypy_path = 'src'
 explicit_package_bases = true
+
+[tool.flake8]
+max-line-length = 119
+extend-ignore = "E203"

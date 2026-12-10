@@ -1,14 +1,9 @@
-import pytest
-from unittest.mock import patch, MagicMock
+from unittest.mock import patch
 
-from src.main import (
-    filter_aeroplanes,
-    get_aeroplanes_by_altitude,
-    sort_aeroplanes,
-    get_top_aeroplanes,
-    print_aeroplanes,
-    user_interaction,
-)
+import pytest
+
+from src.main import (filter_aeroplanes, get_aeroplanes_by_altitude, get_top_aeroplanes, print_aeroplanes,
+                      sort_aeroplanes, user_interaction)
 from src.models.aeroplane import Aeroplane
 
 
