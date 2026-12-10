@@ -1,0 +1,2641 @@
+[
+  {
+    "icao24": "343194",
+    "callsign": "VLG77EU",
+    "origin_country": "Spain",
+    "velocity": 215.13,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "4aca94",
+    "callsign": "NSZ9091",
+    "origin_country": "Sweden",
+    "velocity": 231.73,
+    "baro_altitude": 10668
+  },
+  {
+    "icao24": "4aca99",
+    "callsign": "NSZ5718",
+    "origin_country": "Sweden",
+    "velocity": 227.13,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "344498",
+    "callsign": "IBS16RW",
+    "origin_country": "Spain",
+    "velocity": 227.81,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "343141",
+    "callsign": "IBS16VZ",
+    "origin_country": "Spain",
+    "velocity": 220.15,
+    "baro_altitude": 9448.8
+  },
+  {
+    "icao24": "344459",
+    "callsign": "AEA56CW",
+    "origin_country": "Spain",
+    "velocity": 49.39,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "344446",
+    "callsign": "AEA7707",
+    "origin_country": "Spain",
+    "velocity": 220.44,
+    "baro_altitude": 9144
+  },
+  {
+    "icao24": "4400b3",
+    "callsign": "EJU67PY",
+    "origin_country": "Austria",
+    "velocity": 198.87,
+    "baro_altitude": 7231.38
+  },
+  {
+    "icao24": "34440a",
+    "callsign": "VLG47AV",
+    "origin_country": "Spain",
+    "velocity": 207.65,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "34440b",
+    "callsign": "VLG27VG",
+    "origin_country": "Spain",
+    "velocity": 190.99,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "471f31",
+    "callsign": "WZZ61JE",
+    "origin_country": "Hungary",
+    "velocity": 213.64,
+    "baro_altitude": 10988.04
+  },
+  {
+    "icao24": "471f01",
+    "callsign": "WMT5ZD",
+    "origin_country": "Hungary",
+    "velocity": 196.02,
+    "baro_altitude": 6057.9
+  },
+  {
+    "icao24": "3430cc",
+    "callsign": "VLG1480",
+    "origin_country": "Spain",
+    "velocity": 0.06,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "3443d5",
+    "callsign": "VLG7SZ",
+    "origin_country": "Spain",
+    "velocity": 225.76,
+    "baro_altitude": 10058.4
+  },
+  {
+    "icao24": "471fa1",
+    "callsign": "WZZ4040",
+    "origin_country": "Hungary",
+    "velocity": 215.17,
+    "baro_altitude": 10980.42
+  },
+  {
+    "icao24": "34324e",
+    "callsign": "IBE07YT",
+    "origin_country": "Spain",
+    "velocity": 208.97,
+    "baro_altitude": 11574.78
+  },
+  {
+    "icao24": "4401e4",
+    "callsign": "EJU42BH",
+    "origin_country": "Austria",
+    "velocity": 194.18,
+    "baro_altitude": 8161.02
+  },
+  {
+    "icao24": "34454b",
+    "callsign": "VLG4EZ",
+    "origin_country": "Spain",
+    "velocity": 200.5,
+    "baro_altitude": 5928.36
+  },
+  {
+    "icao24": "344501",
+    "callsign": "VLG98EY",
+    "origin_country": "Spain",
+    "velocity": 252.16,
+    "baro_altitude": 9425.94
+  },
+  {
+    "icao24": "738054",
+    "callsign": "ELY391",
+    "origin_country": "Israel",
+    "velocity": 168.16,
+    "baro_altitude": 4511.04
+  },
+  {
+    "icao24": "738052",
+    "callsign": "ELY376",
+    "origin_country": "Israel",
+    "velocity": 218.77,
+    "baro_altitude": 9753.6
+  },
+  {
+    "icao24": "738055",
+    "callsign": "ELY397",
+    "origin_country": "Israel",
+    "velocity": 146.7,
+    "baro_altitude": 5257.8
+  },
+  {
+    "icao24": "3453c3",
+    "callsign": "VLG3KB",
+    "origin_country": "Spain",
+    "velocity": 227.89,
+    "baro_altitude": 10668
+  },
+  {
+    "icao24": "440080",
+    "callsign": "EJU49ZB",
+    "origin_country": "Austria",
+    "velocity": 218.56,
+    "baro_altitude": 11590.02
+  },
+  {
+    "icao24": "440005",
+    "callsign": "EJU7651",
+    "origin_country": "Austria",
+    "velocity": 4.12,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "440036",
+    "callsign": "EJU39PR",
+    "origin_country": "Austria",
+    "velocity": 209.81,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "344295",
+    "callsign": "ANE2537",
+    "origin_country": "Spain",
+    "velocity": 93.48,
+    "baro_altitude": 1013.46
+  },
+  {
+    "icao24": "34558c",
+    "callsign": "RSC67WL",
+    "origin_country": "Spain",
+    "velocity": 75.49,
+    "baro_altitude": 1127.76
+  },
+  {
+    "icao24": "471d6b",
+    "callsign": "WZZ5GT",
+    "origin_country": "Hungary",
+    "velocity": 206.32,
+    "baro_altitude": 10965.18
+  },
+  {
+    "icao24": "471d6e",
+    "callsign": "WZZ96",
+    "origin_country": "Hungary",
+    "velocity": 151.72,
+    "baro_altitude": 3055.62
+  },
+  {
+    "icao24": "471d60",
+    "callsign": "WZZ4061",
+    "origin_country": "Hungary",
+    "velocity": 246.5,
+    "baro_altitude": 9982.2
+  },
+  {
+    "icao24": "344216",
+    "callsign": "AEA7404",
+    "origin_country": "Spain",
+    "velocity": 160.1,
+    "baro_altitude": 3048
+  },
+  {
+    "icao24": "344218",
+    "callsign": "ANE39JK",
+    "origin_country": "Spain",
+    "velocity": 89.57,
+    "baro_altitude": 1813.56
+  },
+  {
+    "icao24": "344213",
+    "callsign": "ANE19XR",
+    "origin_country": "Spain",
+    "velocity": 243.68,
+    "baro_altitude": 10668
+  },
+  {
+    "icao24": "440195",
+    "callsign": "EJU53WJ",
+    "origin_country": "Austria",
+    "velocity": 219.93,
+    "baro_altitude": 11590.02
+  },
+  {
+    "icao24": "471dbc",
+    "callsign": "WZZ11BK",
+    "origin_country": "Hungary",
+    "velocity": 231.73,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "440141",
+    "callsign": "EJU82FK",
+    "origin_country": "Austria",
+    "velocity": 212.31,
+    "baro_altitude": 11590.02
+  },
+  {
+    "icao24": "452134",
+    "callsign": "DAH1027",
+    "origin_country": "Bulgaria",
+    "velocity": 166.51,
+    "baro_altitude": 4069.08
+  },
+  {
+    "icao24": "471db4",
+    "callsign": "WMT6370",
+    "origin_country": "Hungary",
+    "velocity": 239.34,
+    "baro_altitude": 10668
+  },
+  {
+    "icao24": "471db9",
+    "callsign": "WZZ331",
+    "origin_country": "Hungary",
+    "velocity": 185.05,
+    "baro_altitude": 5577.84
+  },
+  {
+    "icao24": "471db3",
+    "callsign": "WMT7151",
+    "origin_country": "Hungary",
+    "velocity": 204.91,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "440102",
+    "callsign": "TAY2MN",
+    "origin_country": "Austria",
+    "velocity": 222.64,
+    "baro_altitude": 9738.36
+  },
+  {
+    "icao24": "4892c5",
+    "callsign": "ENT8PC",
+    "origin_country": "Poland",
+    "velocity": 208.8,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "345698",
+    "callsign": "ANE1041",
+    "origin_country": "Spain",
+    "velocity": 219.7,
+    "baro_altitude": 9753.6
+  },
+  {
+    "icao24": "e07246",
+    "callsign": "ARG1133",
+    "origin_country": "Argentina",
+    "velocity": 234.89,
+    "baro_altitude": 10058.4
+  },
+  {
+    "icao24": "345692",
+    "callsign": "IBE06MR",
+    "origin_country": "Spain",
+    "velocity": 243.53,
+    "baro_altitude": 10668
+  },
+  {
+    "icao24": "345686",
+    "callsign": "IBS16JZ",
+    "origin_country": "Spain",
+    "velocity": 236.78,
+    "baro_altitude": 9243.06
+  },
+  {
+    "icao24": "345687",
+    "callsign": "ANE2446",
+    "origin_country": "Spain",
+    "velocity": 218.12,
+    "baro_altitude": 9144
+  },
+  {
+    "icao24": "345645",
+    "callsign": "VLG4GT",
+    "origin_country": "Spain",
+    "velocity": 236.52,
+    "baro_altitude": 11247.12
+  },
+  {
+    "icao24": "344307",
+    "callsign": "ANE20BQ",
+    "origin_country": "Spain",
+    "velocity": 133.25,
+    "baro_altitude": 5486.4
+  },
+  {
+    "icao24": "34560d",
+    "callsign": "VLG7673",
+    "origin_country": "Spain",
+    "velocity": 220.48,
+    "baro_altitude": 4914.9
+  },
+  {
+    "icao24": "345614",
+    "callsign": "VLG8YN",
+    "origin_country": "Spain",
+    "velocity": 222.72,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "39dd04",
+    "callsign": "TVF20CJ",
+    "origin_country": "France",
+    "velocity": 139.57,
+    "baro_altitude": 3543.3
+  },
+  {
+    "icao24": "39dd00",
+    "callsign": "TVF28VV",
+    "origin_country": "France",
+    "velocity": 245.94,
+    "baro_altitude": 9159.24
+  },
+  {
+    "icao24": "3451d8",
+    "callsign": "ANE1234",
+    "origin_country": "Spain",
+    "velocity": 216.29,
+    "baro_altitude": 8534.4
+  },
+  {
+    "icao24": "3451d5",
+    "callsign": "VLG92AC",
+    "origin_country": "Spain",
+    "velocity": 206.26,
+    "baro_altitude": 10355.58
+  },
+  {
+    "icao24": "02010d",
+    "callsign": "MAC114",
+    "origin_country": "Morocco",
+    "velocity": 242.86,
+    "baro_altitude": 11277.6
+  },
+  {
+    "icao24": "020112",
+    "callsign": "RAM1693",
+    "origin_country": "Morocco",
+    "velocity": 236.9,
+    "baro_altitude": 11277.6
+  },
+  {
+    "icao24": "738288",
+    "callsign": "ISR182",
+    "origin_country": "Israel",
+    "velocity": 225.86,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "020176",
+    "callsign": "MAC456",
+    "origin_country": "Morocco",
+    "velocity": 252.61,
+    "baro_altitude": 11262.36
+  },
+  {
+    "icao24": "02012b",
+    "callsign": "MAC118",
+    "origin_country": "Morocco",
+    "velocity": 259.31,
+    "baro_altitude": 10668
+  },
+  {
+    "icao24": "020145",
+    "callsign": "MAC376",
+    "origin_country": "Morocco",
+    "velocity": 8.23,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "346691",
+    "callsign": "VLG7KK",
+    "origin_country": "Spain",
+    "velocity": 233.9,
+    "baro_altitude": 10675.62
+  },
+  {
+    "icao24": "8018fb",
+    "callsign": "VTJRQ",
+    "origin_country": "India",
+    "velocity": 0,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "346689",
+    "callsign": "IBB96EW",
+    "origin_country": "Spain",
+    "velocity": 239.95,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "02019d",
+    "callsign": "MAC378",
+    "origin_country": "Morocco",
+    "velocity": 237.82,
+    "baro_altitude": 11269.98
+  },
+  {
+    "icao24": "02019c",
+    "callsign": "MAC472",
+    "origin_country": "Morocco",
+    "velocity": 257.28,
+    "baro_altitude": 10668
+  },
+  {
+    "icao24": "0200ea",
+    "callsign": "RAM733M",
+    "origin_country": "Morocco",
+    "velocity": 215.63,
+    "baro_altitude": 8039.1
+  },
+  {
+    "icao24": "34660f",
+    "callsign": "VOE1343",
+    "origin_country": "Spain",
+    "velocity": 218.45,
+    "baro_altitude": 8930.64
+  },
+  {
+    "icao24": "346613",
+    "callsign": "VOE6UV",
+    "origin_country": "Spain",
+    "velocity": 85.82,
+    "baro_altitude": 1188.72
+  },
+  {
+    "icao24": "0200e1",
+    "callsign": "CNCPC",
+    "origin_country": "Morocco",
+    "velocity": 167.81,
+    "baro_altitude": 7010.4
+  },
+  {
+    "icao24": "0200ca",
+    "callsign": "RAM801F",
+    "origin_country": "Morocco",
+    "velocity": 249.56,
+    "baro_altitude": 11826.24
+  },
+  {
+    "icao24": "a49ae3",
+    "callsign": "UPS243",
+    "origin_country": "United States",
+    "velocity": 193.16,
+    "baro_altitude": 6187.44
+  },
+  {
+    "icao24": "4bb159",
+    "callsign": "THY6429",
+    "origin_country": "Turkey",
+    "velocity": 235.37,
+    "baro_altitude": 10759.44
+  },
+  {
+    "icao24": "02006f",
+    "callsign": "RAM797L",
+    "origin_country": "Morocco",
+    "velocity": 172.44,
+    "baro_altitude": 5288.28
+  },
+  {
+    "icao24": "02005a",
+    "callsign": "RAM691T",
+    "origin_country": "Morocco",
+    "velocity": 235.48,
+    "baro_altitude": 11277.6
+  },
+  {
+    "icao24": "34538e",
+    "callsign": "AEA46TX",
+    "origin_country": "Spain",
+    "velocity": 214.76,
+    "baro_altitude": 7315.2
+  },
+  {
+    "icao24": "02008b",
+    "callsign": "RAM935",
+    "origin_country": "Morocco",
+    "velocity": 225.97,
+    "baro_altitude": 11277.6
+  },
+  {
+    "icao24": "020092",
+    "callsign": "RAM721P",
+    "origin_country": "Morocco",
+    "velocity": 174.56,
+    "baro_altitude": 5410.2
+  },
+  {
+    "icao24": "34540f",
+    "callsign": null,
+    "origin_country": "Spain",
+    "velocity": 12.35,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "4ac999",
+    "callsign": "GFM6Y",
+    "origin_country": "Sweden",
+    "velocity": 224.21,
+    "baro_altitude": 12496.8
+  },
+  {
+    "icao24": "4ac98a",
+    "callsign": "SWT9VL",
+    "origin_country": "Sweden",
+    "velocity": 195.28,
+    "baro_altitude": 6781.8
+  },
+  {
+    "icao24": "3475d9",
+    "callsign": "VLG1BH",
+    "origin_country": "Spain",
+    "velocity": 170.65,
+    "baro_altitude": 3558.54
+  },
+  {
+    "icao24": "3475d8",
+    "callsign": "VLG88ZT",
+    "origin_country": "Spain",
+    "velocity": 218.29,
+    "baro_altitude": 9052.56
+  },
+  {
+    "icao24": "e8046e",
+    "callsign": "TAM8151",
+    "origin_country": "Chile",
+    "velocity": 235.62,
+    "baro_altitude": 11269.98
+  },
+  {
+    "icao24": "40653a",
+    "callsign": "EZY38QY",
+    "origin_country": "United Kingdom",
+    "velocity": 202.86,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "346385",
+    "callsign": "AEA25VM",
+    "origin_country": "Spain",
+    "velocity": 250.88,
+    "baro_altitude": 12192
+  },
+  {
+    "icao24": "34768e",
+    "callsign": "VLG88JU",
+    "origin_country": "Spain",
+    "velocity": 249.4,
+    "baro_altitude": 8115.3
+  },
+  {
+    "icao24": "34768f",
+    "callsign": "VLG1NV",
+    "origin_country": "Spain",
+    "velocity": 232.76,
+    "baro_altitude": 10980.42
+  },
+  {
+    "icao24": "34768c",
+    "callsign": "VLG57LX",
+    "origin_country": "Spain",
+    "velocity": 209.74,
+    "baro_altitude": 7010.4
+  },
+  {
+    "icao24": "347690",
+    "callsign": "VLG67MW",
+    "origin_country": "Spain",
+    "velocity": 208.45,
+    "baro_altitude": 8214.36
+  },
+  {
+    "icao24": "34644c",
+    "callsign": "IBS15EL",
+    "origin_country": "Spain",
+    "velocity": 180.23,
+    "baro_altitude": 6172.2
+  },
+  {
+    "icao24": "346458",
+    "callsign": "IBE0425",
+    "origin_country": "Spain",
+    "velocity": 129.76,
+    "baro_altitude": 2750.82
+  },
+  {
+    "icao24": "406544",
+    "callsign": "EZY93CF",
+    "origin_country": "United Kingdom",
+    "velocity": 219.13,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "406540",
+    "callsign": "EZY47HR",
+    "origin_country": "United Kingdom",
+    "velocity": 222.23,
+    "baro_altitude": 10980.42
+  },
+  {
+    "icao24": "406539",
+    "callsign": "EZY37MX",
+    "origin_country": "United Kingdom",
+    "velocity": 0,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "44cc46",
+    "callsign": "BEL6ZJ",
+    "origin_country": "Belgium",
+    "velocity": 206.51,
+    "baro_altitude": 10363.2
+  },
+  {
+    "icao24": "461f5c",
+    "callsign": "OHLWU",
+    "origin_country": "Finland",
+    "velocity": 0,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "4065de",
+    "callsign": "BAW43",
+    "origin_country": "United Kingdom",
+    "velocity": 270.33,
+    "baro_altitude": 9448.8
+  },
+  {
+    "icao24": "461fa0",
+    "callsign": "FIN6HC",
+    "origin_country": "Finland",
+    "velocity": 244.37,
+    "baro_altitude": 10675.62
+  },
+  {
+    "icao24": "345250",
+    "callsign": "ANE1315",
+    "origin_country": "Spain",
+    "velocity": 218.15,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "0201c0",
+    "callsign": "RAM851W",
+    "origin_country": "Morocco",
+    "velocity": 235.62,
+    "baro_altitude": 11277.6
+  },
+  {
+    "icao24": "0201b6",
+    "callsign": "RAM674K",
+    "origin_country": "Morocco",
+    "velocity": 70.46,
+    "baro_altitude": 243.84
+  },
+  {
+    "icao24": "406660",
+    "callsign": "TOM539",
+    "origin_country": "United Kingdom",
+    "velocity": 222.37,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "345215",
+    "callsign": "AEA28RJ",
+    "origin_country": "Spain",
+    "velocity": 0,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "4d00c3",
+    "callsign": "LGL600",
+    "origin_country": "Luxembourg",
+    "velocity": 220.41,
+    "baro_altitude": 12192
+  },
+  {
+    "icao24": "345207",
+    "callsign": "VLG2FJ",
+    "origin_country": "Spain",
+    "velocity": 229.8,
+    "baro_altitude": 10050.78
+  },
+  {
+    "icao24": "3c49b1",
+    "callsign": "TUI4GN",
+    "origin_country": "Germany",
+    "velocity": 213.75,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "406fdb",
+    "callsign": "EZY57GC",
+    "origin_country": "United Kingdom",
+    "velocity": 215.74,
+    "baro_altitude": 8991.6
+  },
+  {
+    "icao24": "71c078",
+    "callsign": "AAR512",
+    "origin_country": "Republic of Korea",
+    "velocity": 110.15,
+    "baro_altitude": 1021.08
+  },
+  {
+    "icao24": "405d0f",
+    "callsign": "EZY17XT",
+    "origin_country": "United Kingdom",
+    "velocity": 226.28,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "407fc1",
+    "callsign": "WUK95NZ",
+    "origin_country": "United Kingdom",
+    "velocity": 212.38,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "407fc7",
+    "callsign": "EZY79AL",
+    "origin_country": "United Kingdom",
+    "velocity": 217.35,
+    "baro_altitude": 11597.64
+  },
+  {
+    "icao24": "407faf",
+    "callsign": "TOM417",
+    "origin_country": "United Kingdom",
+    "velocity": 223.39,
+    "baro_altitude": 12192
+  },
+  {
+    "icao24": "407fae",
+    "callsign": "TOM783",
+    "origin_country": "United Kingdom",
+    "velocity": 214.44,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "4ca2d5",
+    "callsign": "RYR3188",
+    "origin_country": "Ireland",
+    "velocity": 205.77,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "49d365",
+    "callsign": "TVS53B",
+    "origin_country": "Czech Republic",
+    "velocity": 217.51,
+    "baro_altitude": 10546.08
+  },
+  {
+    "icao24": "48e9f0",
+    "callsign": "RYR6WF",
+    "origin_country": "Poland",
+    "velocity": 216.08,
+    "baro_altitude": 7162.8
+  },
+  {
+    "icao24": "401240",
+    "callsign": "EFW2BS",
+    "origin_country": "United Kingdom",
+    "velocity": 218.15,
+    "baro_altitude": 11590.02
+  },
+  {
+    "icao24": "38081a",
+    "callsign": "1234",
+    "origin_country": "France",
+    "velocity": 0.13,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "406e65",
+    "callsign": "EZY24MX",
+    "origin_country": "United Kingdom",
+    "velocity": 211.62,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "405b67",
+    "callsign": "EZY54NG",
+    "origin_country": "United Kingdom",
+    "velocity": 220.2,
+    "baro_altitude": 10226.04
+  },
+  {
+    "icao24": "3423c3",
+    "callsign": "IBE06ED",
+    "origin_country": "Spain",
+    "velocity": 234.62,
+    "baro_altitude": 11292.84
+  },
+  {
+    "icao24": "3424d4",
+    "callsign": "VLG47XQ",
+    "origin_country": "Spain",
+    "velocity": 229.9,
+    "baro_altitude": 10668
+  },
+  {
+    "icao24": "4ca243",
+    "callsign": "RYR88FH",
+    "origin_country": "Ireland",
+    "velocity": 224.08,
+    "baro_altitude": 11277.6
+  },
+  {
+    "icao24": "34258f",
+    "callsign": "VLG6505",
+    "origin_country": "Spain",
+    "velocity": 158.59,
+    "baro_altitude": 3246.12
+  },
+  {
+    "icao24": "342591",
+    "callsign": "VLG93MV",
+    "origin_country": "Spain",
+    "velocity": 231.86,
+    "baro_altitude": 10965.18
+  },
+  {
+    "icao24": "4ca295",
+    "callsign": "EIN76H",
+    "origin_country": "Ireland",
+    "velocity": 229.88,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "4ca27a",
+    "callsign": "RYR46AJ",
+    "origin_country": "Ireland",
+    "velocity": 216.69,
+    "baro_altitude": 10347.96
+  },
+  {
+    "icao24": "4ca24e",
+    "callsign": "RYR3PU",
+    "origin_country": "Ireland",
+    "velocity": 215.88,
+    "baro_altitude": 10264.14
+  },
+  {
+    "icao24": "4ca24d",
+    "callsign": "RYR331X",
+    "origin_country": "Ireland",
+    "velocity": 70.52,
+    "baro_altitude": 144.78
+  },
+  {
+    "icao24": "407fff",
+    "callsign": "EZY58EA",
+    "origin_country": "United Kingdom",
+    "velocity": 208.92,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "39ceb0",
+    "callsign": "TVF41EU",
+    "origin_country": "France",
+    "velocity": 222.76,
+    "baro_altitude": 11887.2
+  },
+  {
+    "icao24": "3420c6",
+    "callsign": "BCS22W",
+    "origin_country": "Spain",
+    "velocity": 106.38,
+    "baro_altitude": 1950.72
+  },
+  {
+    "icao24": "abcf7f",
+    "callsign": "GTI588",
+    "origin_country": "United States",
+    "velocity": 172.28,
+    "baro_altitude": 3352.8
+  },
+  {
+    "icao24": "48c1bb",
+    "callsign": "RYR82XJ",
+    "origin_country": "Poland",
+    "velocity": 228.41,
+    "baro_altitude": 8229.6
+  },
+  {
+    "icao24": "48c1a9",
+    "callsign": "RYR2JY",
+    "origin_country": "Poland",
+    "velocity": 187.34,
+    "baro_altitude": 3848.1
+  },
+  {
+    "icao24": "407cb4",
+    "callsign": "RUK28AZ",
+    "origin_country": "United Kingdom",
+    "velocity": 222.1,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "4010da",
+    "callsign": "EFW2FC",
+    "origin_country": "United Kingdom",
+    "velocity": 209.61,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "407f1f",
+    "callsign": "RUK74VN",
+    "origin_country": "United Kingdom",
+    "velocity": 234.85,
+    "baro_altitude": 11277.6
+  },
+  {
+    "icao24": "407f65",
+    "callsign": null,
+    "origin_country": "United Kingdom",
+    "velocity": 0.51,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "407f63",
+    "callsign": "EZY25KJ",
+    "origin_country": "United Kingdom",
+    "velocity": 199.28,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "407f0d",
+    "callsign": "RUK36BD",
+    "origin_country": "United Kingdom",
+    "velocity": 217.78,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "48c2a5",
+    "callsign": "RYR1CQ",
+    "origin_country": "Poland",
+    "velocity": 219.07,
+    "baro_altitude": 10363.2
+  },
+  {
+    "icao24": "48c2a2",
+    "callsign": "RYR63JN",
+    "origin_country": "Poland",
+    "velocity": 210.48,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "38293a",
+    "callsign": null,
+    "origin_country": "France",
+    "velocity": 0,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "440484",
+    "callsign": "EJU32JV",
+    "origin_country": "Austria",
+    "velocity": 214.39,
+    "baro_altitude": 11590.02
+  },
+  {
+    "icao24": "44040e",
+    "callsign": "BCS56H",
+    "origin_country": "Austria",
+    "velocity": 130.16,
+    "baro_altitude": 2743.2
+  },
+  {
+    "icao24": "342091",
+    "callsign": "IBE04MG",
+    "origin_country": "Spain",
+    "velocity": 10.8,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "46a5e1",
+    "callsign": "SEH926",
+    "origin_country": "Greece",
+    "velocity": 161.56,
+    "baro_altitude": 3192.78
+  },
+  {
+    "icao24": "4402db",
+    "callsign": "EJU38KC",
+    "origin_country": "Austria",
+    "velocity": 206.18,
+    "baro_altitude": 11590.02
+  },
+  {
+    "icao24": "344646",
+    "callsign": "VLG7AH",
+    "origin_country": "Spain",
+    "velocity": 218.85,
+    "baro_altitude": 11285.22
+  },
+  {
+    "icao24": "344644",
+    "callsign": "VLG73WA",
+    "origin_country": "Spain",
+    "velocity": 207.81,
+    "baro_altitude": 10469.88
+  },
+  {
+    "icao24": "407d74",
+    "callsign": "BAW469",
+    "origin_country": "United Kingdom",
+    "velocity": 166.17,
+    "baro_altitude": 4404.36
+  },
+  {
+    "icao24": "48c22d",
+    "callsign": "RYR22MR",
+    "origin_country": "Poland",
+    "velocity": 125.71,
+    "baro_altitude": 1623.06
+  },
+  {
+    "icao24": "48c230",
+    "callsign": "RYR95ER",
+    "origin_country": "Poland",
+    "velocity": 224.81,
+    "baro_altitude": 11277.6
+  },
+  {
+    "icao24": "406a92",
+    "callsign": "EZY51MR",
+    "origin_country": "United Kingdom",
+    "velocity": 220.55,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "4404a4",
+    "callsign": "EJU374E",
+    "origin_country": "Austria",
+    "velocity": 0,
+    "baro_altitude": 60.96
+  },
+  {
+    "icao24": "3432c5",
+    "callsign": "SWT7777",
+    "origin_country": "Spain",
+    "velocity": 123.35,
+    "baro_altitude": 1630.68
+  },
+  {
+    "icao24": "3445d4",
+    "callsign": "IBE0654",
+    "origin_country": "Spain",
+    "velocity": 140.47,
+    "baro_altitude": 5173.98
+  },
+  {
+    "icao24": "4bb722",
+    "callsign": "DAH1209",
+    "origin_country": "Turkey",
+    "velocity": 253.67,
+    "baro_altitude": 10668
+  },
+  {
+    "icao24": "342188",
+    "callsign": "IBS16GT",
+    "origin_country": "Spain",
+    "velocity": 210.9,
+    "baro_altitude": 11277.6
+  },
+  {
+    "icao24": "4952ca",
+    "callsign": "TAP93ZS",
+    "origin_country": "Portugal",
+    "velocity": 231.3,
+    "baro_altitude": 8153.4
+  },
+  {
+    "icao24": "4952cf",
+    "callsign": "TAP755",
+    "origin_country": "Portugal",
+    "velocity": 235.41,
+    "baro_altitude": 11277.6
+  },
+  {
+    "icao24": "4952d3",
+    "callsign": "TAP9LZ",
+    "origin_country": "Portugal",
+    "velocity": 215.56,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "4952c2",
+    "callsign": "TAP67U",
+    "origin_country": "Portugal",
+    "velocity": 6.43,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "4952c5",
+    "callsign": "TAP57W",
+    "origin_country": "Portugal",
+    "velocity": 241.24,
+    "baro_altitude": 11277.6
+  },
+  {
+    "icao24": "4952c8",
+    "callsign": "TAP1366",
+    "origin_country": "Portugal",
+    "velocity": 145.23,
+    "baro_altitude": 3406.14
+  },
+  {
+    "icao24": "49530a",
+    "callsign": "TAP017",
+    "origin_country": "Portugal",
+    "velocity": 232.85,
+    "baro_altitude": 9753.6
+  },
+  {
+    "icao24": "3c5428",
+    "callsign": "BCS3YK",
+    "origin_country": "Germany",
+    "velocity": 86.77,
+    "baro_altitude": 449.58
+  },
+  {
+    "icao24": "3c5433",
+    "callsign": "BCS36V",
+    "origin_country": "Germany",
+    "velocity": 175.77,
+    "baro_altitude": 5783.58
+  },
+  {
+    "icao24": "408052",
+    "callsign": "EZY16DB",
+    "origin_country": "United Kingdom",
+    "velocity": 221.4,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "440cc1",
+    "callsign": "EJU74JR",
+    "origin_country": "Austria",
+    "velocity": 237.85,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "40822e",
+    "callsign": "BAW495",
+    "origin_country": "United Kingdom",
+    "velocity": 193.77,
+    "baro_altitude": 11574.78
+  },
+  {
+    "icao24": "3c6584",
+    "callsign": "DLH08F",
+    "origin_country": "Germany",
+    "velocity": 232.74,
+    "baro_altitude": 11887.2
+  },
+  {
+    "icao24": "348085",
+    "callsign": "AEA9057",
+    "origin_country": "Spain",
+    "velocity": 224.68,
+    "baro_altitude": 12496.8
+  },
+  {
+    "icao24": "348084",
+    "callsign": "AEA53YL",
+    "origin_country": "Spain",
+    "velocity": 142.08,
+    "baro_altitude": 2385.06
+  },
+  {
+    "icao24": "39d315",
+    "callsign": "TVF50MA",
+    "origin_country": "France",
+    "velocity": 205.17,
+    "baro_altitude": 12192
+  },
+  {
+    "icao24": "39d30a",
+    "callsign": "TVF17TD",
+    "origin_country": "France",
+    "velocity": 180.68,
+    "baro_altitude": 10203.18
+  },
+  {
+    "icao24": "40825f",
+    "callsign": "EXS86U",
+    "origin_country": "United Kingdom",
+    "velocity": 214,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "0a0051",
+    "callsign": "2376",
+    "origin_country": "Algeria",
+    "velocity": 138.83,
+    "baro_altitude": 5669.28
+  },
+  {
+    "icao24": "0a0039",
+    "callsign": "DAH6195",
+    "origin_country": "Algeria",
+    "velocity": 139.72,
+    "baro_altitude": 3108.96
+  },
+  {
+    "icao24": "0a001b",
+    "callsign": "DAH1068",
+    "origin_country": "Algeria",
+    "velocity": 195.72,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "0a008e",
+    "callsign": "DAH1193",
+    "origin_country": "Algeria",
+    "velocity": 252.46,
+    "baro_altitude": 9288.78
+  },
+  {
+    "icao24": "0a008a",
+    "callsign": "DAH3004",
+    "origin_country": "Algeria",
+    "velocity": 226.67,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "0a0093",
+    "callsign": null,
+    "origin_country": "Algeria",
+    "velocity": 245.27,
+    "baro_altitude": 10439.4
+  },
+  {
+    "icao24": "0a0090",
+    "callsign": "DAH5010",
+    "origin_country": "Algeria",
+    "velocity": 140.42,
+    "baro_altitude": 2628.9
+  },
+  {
+    "icao24": "0a0077",
+    "callsign": "DAH1033",
+    "origin_country": "Algeria",
+    "velocity": 177.08,
+    "baro_altitude": 2270.76
+  },
+  {
+    "icao24": "0a007b",
+    "callsign": "DTH2202",
+    "origin_country": "Algeria",
+    "velocity": 198.67,
+    "baro_altitude": 5958.84
+  },
+  {
+    "icao24": "0a0019",
+    "callsign": "DAH1093",
+    "origin_country": "Algeria",
+    "velocity": 257.55,
+    "baro_altitude": 10668
+  },
+  {
+    "icao24": "39d303",
+    "callsign": "TVF43RL",
+    "origin_country": "France",
+    "velocity": 204.99,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "39d309",
+    "callsign": "TVF184N",
+    "origin_country": "France",
+    "velocity": 182.55,
+    "baro_altitude": 5227.32
+  },
+  {
+    "icao24": "39d300",
+    "callsign": "TVF45PP",
+    "origin_country": "France",
+    "velocity": 210.62,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "440c6f",
+    "callsign": "EJU45DT",
+    "origin_country": "Austria",
+    "velocity": 210.06,
+    "baro_altitude": 11567.16
+  },
+  {
+    "icao24": "4869c0",
+    "callsign": "TRA7R",
+    "origin_country": "Kingdom of the Netherlands",
+    "velocity": 227.5,
+    "baro_altitude": 10965.18
+  },
+  {
+    "icao24": "495171",
+    "callsign": "RZO174",
+    "origin_country": "Portugal",
+    "velocity": 216.05,
+    "baro_altitude": 11285.22
+  },
+  {
+    "icao24": "49514c",
+    "callsign": "TAP5AS",
+    "origin_country": "Portugal",
+    "velocity": 7.46,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "49514d",
+    "callsign": "TAP442",
+    "origin_country": "Portugal",
+    "velocity": 214.33,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "495150",
+    "callsign": "TAP94GT",
+    "origin_country": "Portugal",
+    "velocity": 152.32,
+    "baro_altitude": 3048
+  },
+  {
+    "icao24": "aa9d48",
+    "callsign": "CMB187",
+    "origin_country": "United States",
+    "velocity": 246.86,
+    "baro_altitude": 10652.76
+  },
+  {
+    "icao24": "4b027c",
+    "callsign": "EZS41AG",
+    "origin_country": "Switzerland",
+    "velocity": 208.89,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "440af5",
+    "callsign": "TAY2VQ",
+    "origin_country": "Austria",
+    "velocity": 99.36,
+    "baro_altitude": 2148.84
+  },
+  {
+    "icao24": "3991e7",
+    "callsign": "AFR99QT",
+    "origin_country": "France",
+    "velocity": 244.37,
+    "baro_altitude": 10058.4
+  },
+  {
+    "icao24": "39e1c6",
+    "callsign": "AIA6412",
+    "origin_country": "France",
+    "velocity": 155.72,
+    "baro_altitude": 3413.76
+  },
+  {
+    "icao24": "4951d9",
+    "callsign": "TAP837",
+    "origin_country": "Portugal",
+    "velocity": 230.97,
+    "baro_altitude": 10660.38
+  },
+  {
+    "icao24": "408000",
+    "callsign": "EZY36ZN",
+    "origin_country": "United Kingdom",
+    "velocity": 210.3,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "495298",
+    "callsign": "TAP871",
+    "origin_country": "Portugal",
+    "velocity": 7.46,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "495290",
+    "callsign": "TAP46RU",
+    "origin_country": "Portugal",
+    "velocity": 1.29,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "495292",
+    "callsign": "TAP3843",
+    "origin_country": "Portugal",
+    "velocity": 71.91,
+    "baro_altitude": 281.94
+  },
+  {
+    "icao24": "7105b2",
+    "callsign": "SVA378",
+    "origin_country": "Saudi Arabia",
+    "velocity": 243.79,
+    "baro_altitude": 10668
+  },
+  {
+    "icao24": "49520f",
+    "callsign": "TAP35MT",
+    "origin_country": "Portugal",
+    "velocity": 206.26,
+    "baro_altitude": 5372.1
+  },
+  {
+    "icao24": "495212",
+    "callsign": "TAP877",
+    "origin_country": "Portugal",
+    "velocity": 246.22,
+    "baro_altitude": 10668
+  },
+  {
+    "icao24": "495215",
+    "callsign": "TAP93MA",
+    "origin_country": "Portugal",
+    "velocity": 5.4,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "3490c5",
+    "callsign": "AEA81EV",
+    "origin_country": "Spain",
+    "velocity": 232.11,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "4ca9d0",
+    "callsign": "RYR3KD",
+    "origin_country": "Ireland",
+    "velocity": 242.91,
+    "baro_altitude": 11277.6
+  },
+  {
+    "icao24": "0a00e4",
+    "callsign": "DAH5358",
+    "origin_country": "Algeria",
+    "velocity": 240.5,
+    "baro_altitude": 6484.62
+  },
+  {
+    "icao24": "4950ea",
+    "callsign": "AZW725",
+    "origin_country": "Portugal",
+    "velocity": 256.87,
+    "baro_altitude": 10668
+  },
+  {
+    "icao24": "4ca9ea",
+    "callsign": "RYR21TV",
+    "origin_country": "Ireland",
+    "velocity": 195.53,
+    "baro_altitude": 6073.14
+  },
+  {
+    "icao24": "4867ec",
+    "callsign": "TRA54Y",
+    "origin_country": "Kingdom of the Netherlands",
+    "velocity": 199.41,
+    "baro_altitude": 5615.94
+  },
+  {
+    "icao24": "4867c1",
+    "callsign": "KLM1508",
+    "origin_country": "Kingdom of the Netherlands",
+    "velocity": 207.8,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "4ca97c",
+    "callsign": "RYR4734",
+    "origin_country": "Ireland",
+    "velocity": 239.29,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "486840",
+    "callsign": "TRA96K",
+    "origin_country": "Kingdom of the Netherlands",
+    "velocity": 231.68,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "48683f",
+    "callsign": "TRA19M",
+    "origin_country": "Kingdom of the Netherlands",
+    "velocity": 213.56,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "a19d49",
+    "callsign": "N203BH",
+    "origin_country": "United States",
+    "velocity": 0.06,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "3c7438",
+    "callsign": "TUI8KN",
+    "origin_country": "Germany",
+    "velocity": 218.46,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "3c7428",
+    "callsign": "TUI7YA",
+    "origin_country": "Germany",
+    "velocity": 221.34,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "4868ba",
+    "callsign": "TRA57V",
+    "origin_country": "Kingdom of the Netherlands",
+    "velocity": 222.13,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "3c7422",
+    "callsign": "TUI79N",
+    "origin_country": "Germany",
+    "velocity": 213.8,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "440b1e",
+    "callsign": "EJU81CR",
+    "origin_country": "Austria",
+    "velocity": 204.22,
+    "baro_altitude": 10363.2
+  },
+  {
+    "icao24": "4868b9",
+    "callsign": "TRA44Q",
+    "origin_country": "Kingdom of the Netherlands",
+    "velocity": 220.14,
+    "baro_altitude": 11590.02
+  },
+  {
+    "icao24": "4ca92d",
+    "callsign": "EIN7MR",
+    "origin_country": "Ireland",
+    "velocity": 214.45,
+    "baro_altitude": 11269.98
+  },
+  {
+    "icao24": "45d068",
+    "callsign": "VKG366",
+    "origin_country": "Denmark",
+    "velocity": 225.31,
+    "baro_altitude": 10668
+  },
+  {
+    "icao24": "4ca84a",
+    "callsign": "RYR88RR",
+    "origin_country": "Ireland",
+    "velocity": 226.3,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "4ca853",
+    "callsign": "RYR3514",
+    "origin_country": "Ireland",
+    "velocity": 230.9,
+    "baro_altitude": 12192
+  },
+  {
+    "icao24": "4a04a1",
+    "callsign": "MAF133P",
+    "origin_country": "Romania",
+    "velocity": 202.22,
+    "baro_altitude": 5585.46
+  },
+  {
+    "icao24": "4ca7b3",
+    "callsign": "RYR96JK",
+    "origin_country": "Ireland",
+    "velocity": 208.49,
+    "baro_altitude": 11087.1
+  },
+  {
+    "icao24": "44d2b6",
+    "callsign": "JAF83M",
+    "origin_country": "Belgium",
+    "velocity": 208.24,
+    "baro_altitude": 12192
+  },
+  {
+    "icao24": "4ca6fb",
+    "callsign": "RYR9NF",
+    "origin_country": "Ireland",
+    "velocity": 243.3,
+    "baro_altitude": 11277.6
+  },
+  {
+    "icao24": "7811a3",
+    "callsign": "CCA898",
+    "origin_country": "China",
+    "velocity": 245.35,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "4ca847",
+    "callsign": "RYR13AW",
+    "origin_country": "Ireland",
+    "velocity": 239.26,
+    "baro_altitude": 11277.6
+  },
+  {
+    "icao24": "4ca849",
+    "callsign": "RYR32MB",
+    "origin_country": "Ireland",
+    "velocity": 234.2,
+    "baro_altitude": 10668
+  },
+  {
+    "icao24": "501d20",
+    "callsign": "LWG5330",
+    "origin_country": "Croatia",
+    "velocity": 139.57,
+    "baro_altitude": 2331.72
+  },
+  {
+    "icao24": "3ce8e8",
+    "callsign": "IFA1495",
+    "origin_country": "Germany",
+    "velocity": 216.51,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "4ca762",
+    "callsign": "RYR9QM",
+    "origin_country": "Ireland",
+    "velocity": 229.48,
+    "baro_altitude": 10538.46
+  },
+  {
+    "icao24": "4ca73f",
+    "callsign": "RYR962N",
+    "origin_country": "Ireland",
+    "velocity": 252.61,
+    "baro_altitude": 11018.52
+  },
+  {
+    "icao24": "4ca6a4",
+    "callsign": "RYR41UK",
+    "origin_country": "Ireland",
+    "velocity": 223.69,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "4866ee",
+    "callsign": "TRA9Y",
+    "origin_country": "Kingdom of the Netherlands",
+    "velocity": 226.04,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "4853d2",
+    "callsign": "TRA64Z",
+    "origin_country": "Kingdom of the Netherlands",
+    "velocity": 221.04,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "341682",
+    "callsign": "IBS17BT",
+    "origin_country": "Spain",
+    "velocity": 9.26,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "3c1bac",
+    "callsign": "BCS1LG",
+    "origin_country": "Germany",
+    "velocity": 213.82,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "48ea4d",
+    "callsign": "RYR8BR",
+    "origin_country": "Poland",
+    "velocity": 219.82,
+    "baro_altitude": 9928.86
+  },
+  {
+    "icao24": "4ca702",
+    "callsign": "RYR76WU",
+    "origin_country": "Ireland",
+    "velocity": 224.16,
+    "baro_altitude": 22037.04
+  },
+  {
+    "icao24": "346186",
+    "callsign": "IBE06HA",
+    "origin_country": "Spain",
+    "velocity": 211.49,
+    "baro_altitude": 8823.96
+  },
+  {
+    "icao24": "346182",
+    "callsign": "ANE2496",
+    "origin_country": "Spain",
+    "velocity": 146.32,
+    "baro_altitude": 3048
+  },
+  {
+    "icao24": "406319",
+    "callsign": "EZY24PA",
+    "origin_country": "United Kingdom",
+    "velocity": 214.67,
+    "baro_altitude": 11590.02
+  },
+  {
+    "icao24": "388c7b",
+    "callsign": "FWZFB",
+    "origin_country": "France",
+    "velocity": 0,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "40768b",
+    "callsign": "EZY62DR",
+    "origin_country": "United Kingdom",
+    "velocity": 230.73,
+    "baro_altitude": 10980.42
+  },
+  {
+    "icao24": "407688",
+    "callsign": "EZY87AD",
+    "origin_country": "United Kingdom",
+    "velocity": 210.17,
+    "baro_altitude": 11590.02
+  },
+  {
+    "icao24": "347553",
+    "callsign": "IBS1510",
+    "origin_country": "Spain",
+    "velocity": 227.84,
+    "baro_altitude": 10965.18
+  },
+  {
+    "icao24": "34620d",
+    "callsign": "IBE06GZ",
+    "origin_country": "Spain",
+    "velocity": 212.83,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "3c496a",
+    "callsign": "TUI8L",
+    "origin_country": "Germany",
+    "velocity": 203.04,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "34750f",
+    "callsign": "AEA7160",
+    "origin_country": "Spain",
+    "velocity": 221.74,
+    "baro_altitude": 7566.66
+  },
+  {
+    "icao24": "34750b",
+    "callsign": "AEA14XM",
+    "origin_country": "Spain",
+    "velocity": 101.16,
+    "baro_altitude": 1264.92
+  },
+  {
+    "icao24": "400d5a",
+    "callsign": "BAW411",
+    "origin_country": "United Kingdom",
+    "velocity": 202.47,
+    "baro_altitude": 6499.86
+  },
+  {
+    "icao24": "4074b8",
+    "callsign": "EZY59CD",
+    "origin_country": "United Kingdom",
+    "velocity": 218.79,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "3474da",
+    "callsign": "IBS15GV",
+    "origin_country": "Spain",
+    "velocity": 240.72,
+    "baro_altitude": 9136.38
+  },
+  {
+    "icao24": "4cafb3",
+    "callsign": "RYR6672",
+    "origin_country": "Ireland",
+    "velocity": 246.55,
+    "baro_altitude": 11277.6
+  },
+  {
+    "icao24": "3977db",
+    "callsign": "FWCGO",
+    "origin_country": "France",
+    "velocity": 0,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "4caff6",
+    "callsign": "RYR34BK",
+    "origin_country": "Ireland",
+    "velocity": 234.27,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "4caff8",
+    "callsign": "RYR76QB",
+    "origin_country": "Ireland",
+    "velocity": 202.9,
+    "baro_altitude": 6766.56
+  },
+  {
+    "icao24": "406442",
+    "callsign": "EZY29UB",
+    "origin_country": "United Kingdom",
+    "velocity": 212.25,
+    "baro_altitude": 11574.78
+  },
+  {
+    "icao24": "406444",
+    "callsign": "EZY83RJ",
+    "origin_country": "United Kingdom",
+    "velocity": 206.92,
+    "baro_altitude": 10980.42
+  },
+  {
+    "icao24": "3964e4",
+    "callsign": "TVF737",
+    "origin_country": "France",
+    "velocity": 205.5,
+    "baro_altitude": 12192
+  },
+  {
+    "icao24": "3964e2",
+    "callsign": "TVF69MB",
+    "origin_country": "France",
+    "velocity": 204.75,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "3964f0",
+    "callsign": "TVF84WU",
+    "origin_country": "France",
+    "velocity": 146.87,
+    "baro_altitude": 4991.1
+  },
+  {
+    "icao24": "4b1a2e",
+    "callsign": "EJU35KQ",
+    "origin_country": "Switzerland",
+    "velocity": 8.23,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "4b1a2a",
+    "callsign": "EJU71GM",
+    "origin_country": "Switzerland",
+    "velocity": 200.48,
+    "baro_altitude": 11574.78
+  },
+  {
+    "icao24": "347658",
+    "callsign": "VLG4ZG",
+    "origin_country": "Spain",
+    "velocity": 224.7,
+    "baro_altitude": 5181.6
+  },
+  {
+    "icao24": "4b1a34",
+    "callsign": "EZS98PF",
+    "origin_country": "Switzerland",
+    "velocity": 210.22,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "347648",
+    "callsign": "IBB39RP",
+    "origin_country": "Spain",
+    "velocity": 219.71,
+    "baro_altitude": 11887.2
+  },
+  {
+    "icao24": "4b1a28",
+    "callsign": "EZS14BJ",
+    "origin_country": "Switzerland",
+    "velocity": 211.75,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "4b1a29",
+    "callsign": "EZS21BE",
+    "origin_country": "Switzerland",
+    "velocity": 204.19,
+    "baro_altitude": 11574.78
+  },
+  {
+    "icao24": "347647",
+    "callsign": "IBB90ZL",
+    "origin_country": "Spain",
+    "velocity": 229.55,
+    "baro_altitude": 11887.2
+  },
+  {
+    "icao24": "347646",
+    "callsign": "IBB5757",
+    "origin_country": "Spain",
+    "velocity": 219.98,
+    "baro_altitude": 11887.2
+  },
+  {
+    "icao24": "4d24cb",
+    "callsign": "RYR4TR",
+    "origin_country": "Malta",
+    "velocity": 217.22,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "34761a",
+    "callsign": null,
+    "origin_country": "Spain",
+    "velocity": 157.91,
+    "baro_altitude": 3764.28
+  },
+  {
+    "icao24": "40772d",
+    "callsign": "EZY26HW",
+    "origin_country": "United Kingdom",
+    "velocity": 222.24,
+    "baro_altitude": 11590.02
+  },
+  {
+    "icao24": "40772e",
+    "callsign": "EZY42HQ",
+    "origin_country": "United Kingdom",
+    "velocity": 223.88,
+    "baro_altitude": 11574.78
+  },
+  {
+    "icao24": "4d24b5",
+    "callsign": "WMT8867",
+    "origin_country": "Malta",
+    "velocity": 238.14,
+    "baro_altitude": 9768.84
+  },
+  {
+    "icao24": "4caea0",
+    "callsign": "RYR2FH",
+    "origin_country": "Ireland",
+    "velocity": 217.06,
+    "baro_altitude": 8991.6
+  },
+  {
+    "icao24": "4caee6",
+    "callsign": "RYR1DD",
+    "origin_country": "Ireland",
+    "velocity": 217.19,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "4caee8",
+    "callsign": "RYR9NN",
+    "origin_country": "Ireland",
+    "velocity": 4.37,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "4d2534",
+    "callsign": "WZZ224",
+    "origin_country": "Malta",
+    "velocity": 228.78,
+    "baro_altitude": 10965.18
+  },
+  {
+    "icao24": "4d251c",
+    "callsign": "RYR953K",
+    "origin_country": "Malta",
+    "velocity": 7.72,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "347219",
+    "callsign": "IBE0621",
+    "origin_country": "Spain",
+    "velocity": 220.8,
+    "baro_altitude": 10370.82
+  },
+  {
+    "icao24": "348544",
+    "callsign": "AEA1094",
+    "origin_country": "Spain",
+    "velocity": 184.66,
+    "baro_altitude": 7612.38
+  },
+  {
+    "icao24": "348541",
+    "callsign": "AEA91RZ",
+    "origin_country": "Spain",
+    "velocity": 137.88,
+    "baro_altitude": 3771.9
+  },
+  {
+    "icao24": "4caf26",
+    "callsign": "RYR82VA",
+    "origin_country": "Ireland",
+    "velocity": 238.01,
+    "baro_altitude": 7315.2
+  },
+  {
+    "icao24": "4caf35",
+    "callsign": "RYR76XH",
+    "origin_country": "Ireland",
+    "velocity": 241.18,
+    "baro_altitude": 11277.6
+  },
+  {
+    "icao24": "34860c",
+    "callsign": "AEA98DH",
+    "origin_country": "Spain",
+    "velocity": 140.96,
+    "baro_altitude": 4076.7
+  },
+  {
+    "icao24": "348609",
+    "callsign": "AEA67YN",
+    "origin_country": "Spain",
+    "velocity": 143.22,
+    "baro_altitude": 3208.02
+  },
+  {
+    "icao24": "4caf2a",
+    "callsign": "RYR6ZL",
+    "origin_country": "Ireland",
+    "velocity": 219.54,
+    "baro_altitude": 12192
+  },
+  {
+    "icao24": "45d96f",
+    "callsign": "VKG725",
+    "origin_country": "Denmark",
+    "velocity": 232.92,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "4d2433",
+    "callsign": "WZZ2894",
+    "origin_country": "Malta",
+    "velocity": 228.42,
+    "baro_altitude": 10363.2
+  },
+  {
+    "icao24": "4d2434",
+    "callsign": "WZZ23PQ",
+    "origin_country": "Malta",
+    "velocity": 178.71,
+    "baro_altitude": 4770.12
+  },
+  {
+    "icao24": "4cadbd",
+    "callsign": "RYR7BY",
+    "origin_country": "Ireland",
+    "velocity": 231.6,
+    "baro_altitude": 11277.6
+  },
+  {
+    "icao24": "4cadba",
+    "callsign": "RYR66QW",
+    "origin_country": "Ireland",
+    "velocity": 220.85,
+    "baro_altitude": 7490.46
+  },
+  {
+    "icao24": "346095",
+    "callsign": null,
+    "origin_country": "Spain",
+    "velocity": 122.36,
+    "baro_altitude": 914.4
+  },
+  {
+    "icao24": "4cada3",
+    "callsign": "RYR2QP",
+    "origin_country": "Ireland",
+    "velocity": 212.92,
+    "baro_altitude": 7033.26
+  },
+  {
+    "icao24": "44a838",
+    "callsign": "JAF70G",
+    "origin_country": "Belgium",
+    "velocity": 220.58,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "4cada4",
+    "callsign": "RYR42DL",
+    "origin_country": "Ireland",
+    "velocity": 170.05,
+    "baro_altitude": 3406.14
+  },
+  {
+    "icao24": "346083",
+    "callsign": "AEA93QP",
+    "origin_country": "Spain",
+    "velocity": 209.72,
+    "baro_altitude": 6736.08
+  },
+  {
+    "icao24": "4cadaa",
+    "callsign": "ITY9763",
+    "origin_country": "Ireland",
+    "velocity": 209.5,
+    "baro_altitude": 11574.78
+  },
+  {
+    "icao24": "497c81",
+    "callsign": "AFP39",
+    "origin_country": "Portugal",
+    "velocity": 87.07,
+    "baro_altitude": 518.16
+  },
+  {
+    "icao24": "4d247c",
+    "callsign": "ANE2298",
+    "origin_country": "Malta",
+    "velocity": 133.76,
+    "baro_altitude": 1897.38
+  },
+  {
+    "icao24": "34604b",
+    "callsign": "ANE52RB",
+    "origin_country": "Spain",
+    "velocity": 73.05,
+    "baro_altitude": 533.4
+  },
+  {
+    "icao24": "346047",
+    "callsign": "VLG3CH",
+    "origin_country": "Spain",
+    "velocity": 253.07,
+    "baro_altitude": 10668
+  },
+  {
+    "icao24": "4d244b",
+    "callsign": "RYR4722",
+    "origin_country": "Malta",
+    "velocity": 239.78,
+    "baro_altitude": 9448.8
+  },
+  {
+    "icao24": "4cadf6",
+    "callsign": "RYR66GP",
+    "origin_country": "Ireland",
+    "velocity": 206.32,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "40756b",
+    "callsign": "EZY18XZ",
+    "origin_country": "United Kingdom",
+    "velocity": 220.66,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "347343",
+    "callsign": "IBE07ZF",
+    "origin_country": "Spain",
+    "velocity": 246.46,
+    "baro_altitude": 11277.6
+  },
+  {
+    "icao24": "40622b",
+    "callsign": "EZY92ZM",
+    "origin_country": "United Kingdom",
+    "velocity": 173.9,
+    "baro_altitude": 4366.26
+  },
+  {
+    "icao24": "407568",
+    "callsign": "EZY64CZ",
+    "origin_country": "United Kingdom",
+    "velocity": 222.9,
+    "baro_altitude": 11590.02
+  },
+  {
+    "icao24": "34731a",
+    "callsign": "NAY76LB",
+    "origin_country": "Spain",
+    "velocity": 142.32,
+    "baro_altitude": 3657.6
+  },
+  {
+    "icao24": "4cae00",
+    "callsign": "RYR64BV",
+    "origin_country": "Ireland",
+    "velocity": 194.68,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "4cae48",
+    "callsign": "RYR7989",
+    "origin_country": "Ireland",
+    "velocity": 236.21,
+    "baro_altitude": 11887.2
+  },
+  {
+    "icao24": "4cae6c",
+    "callsign": "RYR2ME",
+    "origin_country": "Ireland",
+    "velocity": 217.24,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "4cae8c",
+    "callsign": "RYR59TH",
+    "origin_country": "Ireland",
+    "velocity": 225.26,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "4cae97",
+    "callsign": "RYR7TJ",
+    "origin_country": "Ireland",
+    "velocity": 215.24,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "4cae95",
+    "callsign": "RYR17ZF",
+    "origin_country": "Ireland",
+    "velocity": 219.96,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "4cae90",
+    "callsign": "RYR36SC",
+    "origin_country": "Ireland",
+    "velocity": 220.68,
+    "baro_altitude": 7155.18
+  },
+  {
+    "icao24": "4073a0",
+    "callsign": "EZY63XA",
+    "origin_country": "United Kingdom",
+    "velocity": 213.27,
+    "baro_altitude": 11574.78
+  },
+  {
+    "icao24": "4cae67",
+    "callsign": "RYR1NT",
+    "origin_country": "Ireland",
+    "velocity": 227.8,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "3472c9",
+    "callsign": "IBS15HW",
+    "origin_country": "Spain",
+    "velocity": 220.44,
+    "baro_altitude": 9204.96
+  },
+  {
+    "icao24": "4d234a",
+    "callsign": "RYR28YF",
+    "origin_country": "Malta",
+    "velocity": 216.87,
+    "baro_altitude": 8755.38
+  },
+  {
+    "icao24": "3c56eb",
+    "callsign": "EWG52L",
+    "origin_country": "Germany",
+    "velocity": 200.58,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "3985a1",
+    "callsign": "AFR95GW",
+    "origin_country": "France",
+    "velocity": 66.88,
+    "baro_altitude": 91.44
+  },
+  {
+    "icao24": "348345",
+    "callsign": "SWT1811",
+    "origin_country": "Spain",
+    "velocity": 188.66,
+    "baro_altitude": 8991.6
+  },
+  {
+    "icao24": "348306",
+    "callsign": "IBB7DK",
+    "origin_country": "Spain",
+    "velocity": 182.72,
+    "baro_altitude": 3962.4
+  },
+  {
+    "icao24": "348307",
+    "callsign": "IBB40BU",
+    "origin_country": "Spain",
+    "velocity": 205.79,
+    "baro_altitude": 6027.42
+  },
+  {
+    "icao24": "348305",
+    "callsign": "IBB8AQ",
+    "origin_country": "Spain",
+    "velocity": 234.2,
+    "baro_altitude": 11887.2
+  },
+  {
+    "icao24": "4d2383",
+    "callsign": "RYR23XG",
+    "origin_country": "Malta",
+    "velocity": 223.91,
+    "baro_altitude": 12192
+  },
+  {
+    "icao24": "348412",
+    "callsign": "AEA9172",
+    "origin_country": "Spain",
+    "velocity": 230.03,
+    "baro_altitude": 9220.2
+  },
+  {
+    "icao24": "4d2290",
+    "callsign": "RYR9UH",
+    "origin_country": "Malta",
+    "velocity": 39.1,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "4cad28",
+    "callsign": "RYR86TC",
+    "origin_country": "Ireland",
+    "velocity": 77.11,
+    "baro_altitude": 662.94
+  },
+  {
+    "icao24": "4cad11",
+    "callsign": "RYR3CT",
+    "origin_country": "Ireland",
+    "velocity": 220.95,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "4cad3f",
+    "callsign": "RYR49UN",
+    "origin_country": "Ireland",
+    "velocity": 250.66,
+    "baro_altitude": 10668
+  },
+  {
+    "icao24": "4cad3d",
+    "callsign": "RYR34SL",
+    "origin_country": "Ireland",
+    "velocity": 236.62,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "485a85",
+    "callsign": "TFL47A",
+    "origin_country": "Kingdom of the Netherlands",
+    "velocity": 235.2,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "4d2235",
+    "callsign": "RYR93XV",
+    "origin_country": "Malta",
+    "velocity": 217.73,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "3986e7",
+    "callsign": "HOP6278",
+    "origin_country": "France",
+    "velocity": 164.16,
+    "baro_altitude": 4107.18
+  },
+  {
+    "icao24": "3986e1",
+    "callsign": "HOP23GG",
+    "origin_country": "France",
+    "velocity": 0.9,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "4d2242",
+    "callsign": "RYR32LZ",
+    "origin_country": "Malta",
+    "velocity": 209.87,
+    "baro_altitude": 9753.6
+  },
+  {
+    "icao24": "4d2225",
+    "callsign": "RYR3SU",
+    "origin_country": "Malta",
+    "velocity": 232.46,
+    "baro_altitude": 11277.6
+  },
+  {
+    "icao24": "4d2220",
+    "callsign": "RYR3PK",
+    "origin_country": "Malta",
+    "velocity": 189.79,
+    "baro_altitude": 8145.78
+  },
+  {
+    "icao24": "4d226c",
+    "callsign": "RYR97CN",
+    "origin_country": "Malta",
+    "velocity": 132.74,
+    "baro_altitude": 1722.12
+  },
+  {
+    "icao24": "4d226d",
+    "callsign": "RYR3AB",
+    "origin_country": "Malta",
+    "velocity": 171.61,
+    "baro_altitude": 6027.42
+  },
+  {
+    "icao24": "4d2287",
+    "callsign": "RYR57HB",
+    "origin_country": "Malta",
+    "velocity": 234.69,
+    "baro_altitude": 11277.6
+  },
+  {
+    "icao24": "4d2250",
+    "callsign": "RYR33VT",
+    "origin_country": "Malta",
+    "velocity": 234.92,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "34840a",
+    "callsign": "AEA27FA",
+    "origin_country": "Spain",
+    "velocity": 161.51,
+    "baro_altitude": 6172.2
+  },
+  {
+    "icao24": "4d224d",
+    "callsign": "RYR53SZ",
+    "origin_country": "Malta",
+    "velocity": 217.25,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "4d224e",
+    "callsign": "RYR33RU",
+    "origin_country": "Malta",
+    "velocity": 126.27,
+    "baro_altitude": 2712.72
+  },
+  {
+    "icao24": "4d2187",
+    "callsign": "WMT32FE",
+    "origin_country": "Malta",
+    "velocity": 228.09,
+    "baro_altitude": 10363.2
+  },
+  {
+    "icao24": "4cac7f",
+    "callsign": "RYR5UT",
+    "origin_country": "Ireland",
+    "velocity": 219.37,
+    "baro_altitude": 8534.4
+  },
+  {
+    "icao24": "710106",
+    "callsign": "SVA374",
+    "origin_country": "Saudi Arabia",
+    "velocity": 252.64,
+    "baro_altitude": 10668
+  },
+  {
+    "icao24": "4d206c",
+    "callsign": "WMT9722",
+    "origin_country": "Malta",
+    "velocity": 3.09,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "4b18b9",
+    "callsign": "EDW215P",
+    "origin_country": "Switzerland",
+    "velocity": 201.91,
+    "baro_altitude": 11574.78
+  },
+  {
+    "icao24": "4d207d",
+    "callsign": "RYR4391",
+    "origin_country": "Malta",
+    "velocity": 221.98,
+    "baro_altitude": 11582.4
+  },
+  {
+    "icao24": "4d2092",
+    "callsign": "WMT5858",
+    "origin_country": "Malta",
+    "velocity": 175.15,
+    "baro_altitude": 2712.72
+  },
+  {
+    "icao24": "3480c3",
+    "callsign": "IBB19UF",
+    "origin_country": "Spain",
+    "velocity": 224.47,
+    "baro_altitude": 11887.2
+  },
+  {
+    "icao24": "380dda",
+    "callsign": "13744R5A",
+    "origin_country": "France",
+    "velocity": 0,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "4caa5f",
+    "callsign": "RYR88DL",
+    "origin_country": "Ireland",
+    "velocity": 3.6,
+    "baro_altitude": null
+  },
+  {
+    "icao24": "3c66e9",
+    "callsign": "OCN515",
+    "origin_country": "Germany",
+    "velocity": 203.15,
+    "baro_altitude": 10972.8
+  },
+  {
+    "icao24": "348213",
+    "callsign": "IBB50HY",
+    "origin_country": "Spain",
+    "velocity": 212.83,
+    "baro_altitude": 11887.2
+  },
+  {
+    "icao24": "348209",
+    "callsign": "VLG36BU",
+    "origin_country": "Spain",
+    "velocity": 197.12,
+    "baro_altitude": 6675.12
+  },
+  {
+    "icao24": "348208",
+    "callsign": "VLG81MY",
+    "origin_country": "Spain",
+    "velocity": 181.66,
+    "baro_altitude": 3939.54
+  },
+  {
+    "icao24": "3481c4",
+    "callsign": "VO7SN",
+    "origin_country": "Spain",
+    "velocity": 236.28,
+    "baro_altitude": 9753.6
+  }
+]

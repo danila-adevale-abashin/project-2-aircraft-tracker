@@ -34,8 +34,6 @@ python_files = ["test_*.py"]
 addopts = [
     "-ra",                        # Показывать краткую сводку по всем тестам
     "--strict-markers",           # Ошибка при использовании неизвестных маркеров
-    "--cov=src",                  # Собирать покрытие ТОЛЬКО для папки src
-    "--cov-report=term-missing",  # Показывать строки, которые не покрыты тестами
 ]
 
 [tool.coverage.run]
@@ -83,3 +81,7 @@ warn_return_any = true
 exclude = 'venv'
 #mypy_path = 'src'
 explicit_package_bases = true
+
+[tool.flake8]
+max-line-length = 119
+extend-ignore = "E203"
